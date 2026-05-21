@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="ja">
+    <head>
+       
+        <meta charset="UTF-8">
+        <title>KairiTayama | Homepage</title>
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <link rel="stylesheet" href="css/style.css">
+    </head>
+    <body>
+
+    <!--ヘッダー-->
+    <header>
+    <h1>
+        <a href="index.html">
+            <img src="images/logo.png" >
+        </a>
+    </h1>
+
+    
+    <nav id="global_navi">
+        <ul>
+            <li><a href="index.html">Top</a></li>
+            <li><a href="course.html">Profile</a></li>
+            <li><a href="gallery.html">Blog</a></li>
+            <li class="current"><a>●</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+    <!--/ヘッダー-->
+
+
+    
+
+    <!--wrapper-->
+    <div id="wrapper">
+        <!--メイン-->
+        <div id="main">
+            
+            <article>
+                <section>
+                    <h1 id="typing"></h1>
+                    <p>
+                    Fukushima, Japan.
+                    </p>
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d811603.6682149555!2d139.44476107427428!3d37.38210241288247!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x602004816ddcd52f%3A0x341fa6c1d0d6465c!2z56aP5bO255yM!5e0!3m2!1sja!2sjp!4v1779172855036!5m2!1sja!2sjp" width="400" height="300" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    
+
+                </section>
+            </article>
+        </div>
+        <!--/メイン-->
+
+        <!--サイド-->
+            
+        <!--/サイド-->
+
+    </div>
+    <!--/wrapper-->
+
+    <!--フッター-->
+    <footer>
+        
+        <small>&copy; 2026 KairiTayama.</small>
+    </footer>
+    <!--/フッター-->
+    
+
+    <script>
+const text = "Hometown";
+let index = 0;
+
+function typing(){
+    if(index < text.length){
+        document.getElementById("typing").textContent += text.charAt(index);
+        index++;
+        setTimeout(typing, 150);
+    }
+}
+
+typing();
+</script>
+
+
+
+    </body>
+
+</html>

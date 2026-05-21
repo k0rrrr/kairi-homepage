@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="ja">
+    <head>
+        <meta charset="UTF-8">
+        <title>KairiTayama | Homepage</title>
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <link rel="stylesheet" href="css/style.css">
+    </head>
+    <body>
+
+
+    <!--ヘッダー-->
+    <header>
+    <h1>
+        <a href="index.html">
+            <img src="images/logo.png" >
+        </a>
+    </h1>
+
+    
+    <nav id="global_navi">
+        <ul>
+            <li><a href="index.html">Top</a></li>
+            <li><a href="course.html">Profile</a></li>
+            <li><a href="gallery.html">Blog</a></li>
+            <li><a href="access.html">Hometown</a></li>
+            <li class="current"><a>●</a></li>
+        </ul>
+    </nav>
+</header>
+    <!--/ヘッダー-->
+
+
+    
+
+    <!--wrapper-->
+    <div id="wrapper">
+        <!--メイン-->
+        <div id="main">
+            
+            <article>
+                <section>
+                    <h1 id="typing"></h1>
+                    <form id="entry">
+                        <dl>
+                            <dt>name <span class="must">※</span> </dt>
+                            <dd><input type="text" name="name" id="name" required></dd>
+                            <dt>mail <span class="must">※</span> </dt>
+                            <dd><input type="email" name="email" id="email" required></dd>
+                            <dt>content</dt>
+                            <dd><textarea name="detail" id="detail"></textarea></dd>
+
+                        </dl>
+                        <p id="submit_button_cover">
+                            <input type="submit" id="submit_button" value="send">
+                        </p>
+                    </form>
+                </section>
+            </article>
+        </div>
+        <!--/メイン-->
+
+        <!--サイド-->
+            
+        <!--/サイド-->
+
+    </div>
+    <!--/wrapper-->
+
+    <!--フッター-->
+    <footer>
+        
+        <small>&copy; 2026 KairiTayama.</small>
+    </footer>
+    <!--/フッター-->
+
+
+    <script>
+const text = "Contact";
+let index = 0;
+
+function typing(){
+    if(index < text.length){
+        document.getElementById("typing").textContent += text.charAt(index);
+        index++;
+        setTimeout(typing, 150);
+    }
+}
+
+typing();
+</script>
+
+
+    </body>
+
+</html>
